@@ -1,0 +1,28 @@
+{
+	"id": "/",
+	"name": "大上海萌资讯",
+	"short_name": "萌资讯",
+	"description": "郑州大上海城二次元交流群官网，提供近期漫展情报、活动公告与同好交流。",
+	"lang": "zh-CN",
+	"dir": "ltr",
+	"start_url": "/",
+	"scope": "/",
+	"display": "standalone",
+	"theme_color": "#1A9CD4",
+	"background_color": "#1A9CD4",
+	"categories": ["news", "entertainment", "social"],
+	"icons": [
+		{
+			"src": "/icon-192.png",
+			"sizes": "192x192",
+			"type": "image/png",
+			"purpose": "any"
+		},
+		{
+			"src": "/icon-512.png",
+			"sizes": "512x512",
+			"type": "image/png",
+			"purpose": "any"
+		}
+	]
+}
